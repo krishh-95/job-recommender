@@ -1,0 +1,18 @@
+/* App-specific styles */
+.job-card:hover {
+  transform: translateY(-2px);
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+button:active {
+  transform: scale(0.98);
+}
